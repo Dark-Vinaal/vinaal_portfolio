@@ -23,8 +23,8 @@ const contactItems = [
     {
         icon: ExternalLink,
         label: 'Linktree',
-        value: 'linktr.ee/Darkxzz999',
-        href: 'https://linktr.ee/Darkxzz999',
+        value: 'darkxzz.netlify.app',
+        href: 'https://darkxzz.netlify.app/',
     },
 ];
 

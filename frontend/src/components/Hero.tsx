@@ -239,7 +239,7 @@ export default function Hero() {
                 className="mb-6"
               >
                 <span className="inline-block px-4 py-2 rounded-full glass text-sm text-zinc-300">
-                  👋 Welcome to my portfolio
+                  👋🏻 Welcome to my portfolio
                 </span>
               </motion.div>
 
@@ -277,7 +277,7 @@ export default function Hero() {
                 {[
                   { icon: Github, href: 'https://github.com/Dark-Vinaal', label: 'GitHub' },
                   { icon: Linkedin, href: 'https://www.linkedin.com/in/vinaal', label: 'LinkedIn' },
-                  { icon: ExternalLink, href: 'https://linktr.ee/Darkxzz999', label: 'Linktree' },
+                  { icon: ExternalLink, href: 'https://darkxzz.netlify.app/', label: 'Linktree' },
                   { icon: Mail, href: 'mailto:vinaalm898@gmail.com', label: 'Email' },
                 ].map(({ icon: Icon, href, label }) => (
                   <a
@@ -323,7 +323,6 @@ export default function Hero() {
               </motion.div>
             </div>
 
-            {/* RIGHT SIDE - Hidden Reveal Elements */}
             <div className="relative h-[500px] hidden lg:block">
               {/* Time - Top */}
               <HiddenRevealElement

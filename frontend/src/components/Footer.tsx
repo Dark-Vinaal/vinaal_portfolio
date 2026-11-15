@@ -6,7 +6,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 const socialLinks = [
   { icon: Github, href: 'https://github.com/Dark-Vinaal', label: 'GitHub', color: 'hover:bg-zinc-700' },
   { icon: Linkedin, href: 'https://www.linkedin.com/in/vinaal', label: 'LinkedIn', color: 'hover:bg-blue-600' },
-  { icon: ExternalLink, href: 'https://linktr.ee/Darkxzz999', label: 'Linktree', color: 'hover:bg-green-600' },
+  { icon: ExternalLink, href: 'https://darkxzz.netlify.app/', label: 'Linktree', color: 'hover:bg-green-600' },
   { icon: Mail, href: 'mailto:vinaalm898@gmail.com', label: 'Email', color: 'hover:bg-red-600' },
 ];
 

@@ -7,7 +7,7 @@ import ShinyButton from './ShinyButton';
 const socialLinks = [
   { icon: Github, label: 'GitHub', href: 'https://github.com/Dark-Vinaal', color: 'hover:text-white' },
   { icon: Linkedin, label: 'LinkedIn', href: 'https://www.linkedin.com/in/vinaal', color: 'hover:text-blue-400' },
-  { icon: ExternalLink, label: 'Linktree', href: 'https://linktr.ee/Darkxzz999', color: 'hover:text-green-400' },
+  { icon: ExternalLink, label: 'Linktree', href: 'https://darkxzz.netlify.app/', color: 'hover:text-green-400' },
   { icon: Mail, label: 'Email', href: 'mailto:vinaalm898@gmail.com', color: 'hover:text-red-400' },
 ];
 
