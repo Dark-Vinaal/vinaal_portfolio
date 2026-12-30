@@ -298,3 +298,7 @@ A --> G[⚡ Cyberpunk Visual Aesthetics]
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:020111,50:0F2027,100:00F7FF"/>
+
+*If you find this collection useful, consider giving it a* **Star**!
+
+</div>
